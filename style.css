@@ -1,0 +1,78 @@
+/* html{
+  -webkit-app-region: drag;
+} */
+
+body {
+  font-family: Arial, sans-serif;
+  font-family: "Pixelify Sans", sans-serif;
+  background-color: #9ac7e6;
+  -webkit-app-region: drag;
+}
+
+.upperTitle {
+  /* display: inline-block; */
+  text-align: right;
+  color: #011b46;
+  vertical-align: top;
+  user-select: none;
+}
+header {
+  display: flex;
+  align-items: start;
+  /* gap: 10px; */
+  z-index: 9999;
+}
+.shrinkIcon {
+  /* display: inline-block; */
+  width: 8%;
+  vertical-align: top;
+  margin-left: 37%;
+  padding-top: 2%;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+.closeIcon {
+  /* display: inline-block; */
+  width: 7%;
+  text-align: left;
+  padding-top: 2%;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+
+.bg {
+  background: url("assets/background/background.png") no-repeat center center;
+  background-size: cover;
+  height: 85vh;
+  border-radius: 3%;
+  border: 3px solid #011b46;
+  text-align: center;
+  overflow: hidden;
+}
+h1 {
+  margin: 0%;
+  font-size: 50px;
+  padding-top: 30%;
+  padding-bottom: 10%;
+}
+
+button {
+  padding: 20px 80px;
+  text-align: center;
+  background-color: #256096;
+  border-radius: 18px;
+  border: 3px solid #256096;
+  font-family: "Pixelify Sans", sans-serif;
+  color: white;
+  font-size: 30px;
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+.musicIcon{
+  width: 18%;
+  text-align: left;
+  padding-right: 100%;
+  padding-top: 18%;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}

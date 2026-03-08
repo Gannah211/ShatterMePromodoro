@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <title>My Electron App</title> -->
+    <link rel="stylesheet" href="timer.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Pixelify+Sans:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Special+Gothic+Expanded+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body id="index">
+    <header>
+      <div class="upperTitle"><h2 class="titleOfApp">Shatter Me Timer</h2></div>
+      <img
+        class="shrinkIcon"
+        id="shrinkIconid"
+        src="assets/icons/shrinkIcon.png"
+        alt="shrinkIcon"
+      />
+      <img
+        class="closeIcon"
+        id="closeIconid"
+        src="assets/icons/closeIcon.png"
+        alt="closeIcon"
+      />
+    </header>
+    <div class="bg">
+      <img
+        id="backIconid2"
+        class="backIcon"
+        src="assets/icons/backIcon.png"
+        alt="backIcon"
+      />
+      <h1>Waiting Time Finish in..</h1>
+      <div class="waitingAaron">
+        <img class="waitingAaronimg" id="waitingAaronId" src="assets/timer/ArronTimer0.png" alt="waitingAaron">
+      </div>
+      <div id="countdown" class="timer">
+        <span id="minutes">30</span>:<span id="seconds">00</span>
+      </div>
+      <div class="controls">
+        <button id="start-timerKN-btn">Start</button>
+        <button id="stop-timerKN-btn">Stop</button>
+      </div>
+    </div>
+    <audio id="musicPlayer" loop hidden></audio>
+    <script src="renderer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <title>My Electron App</title> -->
+    <link rel="stylesheet" href="charcter.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Pixelify+Sans:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Special+Gothic+Expanded+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body id="index">
+    <header>
+      <div class="upperTitle"><h2 class="titleOfApp">Shatter Me Timer</h2></div>
+      <img
+        class="shrinkIcon"
+        id="shrinkIconid"
+        src="assets/icons/shrinkIcon.png"
+        alt="shrinkIcon"
+      />
+      <img
+        class="closeIcon"
+        id="closeIconid"
+        src="assets/icons/closeIcon.png"
+        alt="closeIcon"
+      />
+    </header>
+    <div class="bg">
+      <img
+        id="backIconid"
+        class="backIcon"
+        src="assets/icons/backIcon.png"
+        alt="backIcon"
+      />
+      <h1>Who will you choose?</h1>
+      <div class="charcters">
+        <div class="Aaron">
+          <img id="Aaronid" class="Aaronimg" src="assets/Menu/ArronMenu.png" alt="Aaron" />
+          <h2>Aaron Warner</h2>
+        </div>
+        <div class="juliette">
+          <img
+            class="julietteimg"
+            id="julietteid"
+            src="assets/Menu/julitteMenu.png"
+            alt="juliette"
+          />
+          <h2>Juliette Ferrars</h2>
+        </div>
+        <div class="Kenji">
+          <img id="Kenjiid" class="Kenjiimg" src="assets/Menu/kinjiMenu.png" alt="Kenji" />
+          <h2>Kenji Kishimoto</h2>
+        </div>
+        <div class="Nazeera">
+          <img
+            class="Nazeeraimg"
+            id="Nazeeraid"
+            src="assets/Menu/naziraMenu.png"
+            alt="Nazeera "
+          />
+          <h2>Nazeera Ibrahim</h2>
+        </div>
+      </div>
+    </div>
+
+    <audio id="musicPlayer" loop hidden></audio>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

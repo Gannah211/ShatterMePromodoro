@@ -1,0 +1,155 @@
+body {
+  font-family: Arial, sans-serif;
+  font-family: "Pixelify Sans", sans-serif;
+  background-color: #9ac7e6;
+  -webkit-app-region: drag;
+}
+.upperTitle {
+  text-align: right;
+  color: #011b46;
+  vertical-align: top;
+  user-select: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+header {
+  display: flex;
+  align-items: start;
+  z-index: 9999;
+}
+.shrinkIcon {
+  /* display: inline-block; */
+  width: 8%;
+  vertical-align: top;
+  margin-left: 37%;
+  padding-top: 2%;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+.closeIcon {
+  /* display: inline-block; */
+  width: 7%;
+  text-align: left;
+  padding-top: 2%;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+.bg {
+  background: url("assets/background/background.png") no-repeat center center;
+  background-size: cover;
+  height: 85vh;
+  border-radius: 3%;
+  border: 3px solid #011b46;
+  text-align: center;
+  overflow: hidden;
+  display: inline-block;
+}
+.backIcon {
+  display: inline-block;
+  width: 7%;
+  text-align: left;
+  padding-top: 2%;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+h1 {
+  display: inline-block;
+  margin: 0%;
+  font-size: 40px;
+  padding-left: 1.5%;
+  padding-bottom: 10%;
+}
+.charcter {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.Aaron h2 {
+  color: white;
+  margin: 0%;
+}
+.charcters {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.Aaron {
+  position: absolute;
+  top: 0%;
+  left: 2%;
+  z-index: 1;
+}
+.Aaronimg {
+  height: 23vh;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+  transition: transform 0.3s ease;
+}
+.Aaronimg:hover {
+  transform: scaleX(-1);
+}
+.Aaron h2 {
+  color: white;
+  margin: 0%;
+}
+.juliette {
+  position: absolute;
+  padding-top: 1.5%;
+  top: 0%;
+  right: 2%;
+  z-index: 2;
+}
+.julietteimg {
+  height: 22vh;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+  transition: transform 0.3s ease;
+}
+.julietteimg:hover {
+  transform: scaleX(-1);
+}
+.juliette h2 {
+  color: white;
+  margin: 0%;
+}
+.Kenji {
+  position: absolute;
+  top: 40%;
+  bottom: 0%;
+  left: 2%;
+  z-index: 3;
+}
+.Kenjiimg {
+  height: 23vh;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+  transition: transform 0.3s ease;
+}
+.Kenjiimg:hover {
+  transform: scaleX(-1);
+}
+.Kenji h2 {
+  color: white;
+  margin: 0%;
+}
+.Nazeera {
+  position: absolute;
+  padding-top: 1.5%;
+  top: 40%;
+  bottom: 0%;
+  right: 2%;
+  z-index: 4;
+}
+.Nazeeraimg {
+  height: 22vh;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+  transition: transform 0.3s ease;
+}
+.Nazeeraimg:hover {
+  transform: scaleX(-1);
+}
+.Nazeera h2 {
+  color: white;
+  margin: 0%;
+}
